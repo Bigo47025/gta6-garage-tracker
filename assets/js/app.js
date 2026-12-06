@@ -50,7 +50,7 @@
     if (v.tag) pills.push(`<span class="pill info">${esc(v.tag)}</span>`);
     if (v.decade) pills.push(`<span class="pill">${esc(v.era)} ${esc(v.decade)}</span>`);
     return `<div class="veh ${x.owned ? 'own' : ''}" data-id="${esc(v.id)}"><div class="nm">${esc(v.name)}</div><div class="sub">${pills.join('')}</div>
-      <div class="acts"><button class="act s" data-k="scanned" aria-pressed="${!!x.scanned}" aria-label="Scanned: ${esc(v.name)}">◎ Scanned</button><button class="act o" data-k="owned" aria-pressed="${!!x.owned}" aria-label="Owned: ${esc(v.name)}">⌂ Owned</button><button class="act w" data-k="wish" aria-pressed="${!!x.wish}" aria-label="Wishlist: ${esc(v.name)}">★ Want</button></div></div>`;
+      <div class="acts"><button class="act s" data-k="scanned" aria-pressed="${!!x.scanned}" aria-label="Scanned: ${esc(v.name)}">◎ Scanned</button><button class="act o" data-k="owned" aria-pressed="${!!x.owned}" aria-label="Owned: ${esc(v.name)}">⌂ Owned</button><button class="act w" data-k="wish" aria-pressed="${!!x.wish}" aria-label="Want: ${esc(v.name)}">★ Want</button></div></div>`;
   }
   function renderList() {
     renderKpis();
