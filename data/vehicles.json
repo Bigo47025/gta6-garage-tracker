@@ -1,0 +1,3029 @@
+{
+ "meta": {
+  "updated": "2026-12-06",
+  "game": "Grand Theft Auto VI (released Nov 19, 2026)",
+  "totals": "557 vehicles in the Progress menu: 277 base models plus 280 standout variants (PowerPyx; matches several other guides).",
+  "baseNote": "All 277 base model names and classes come from gta.guide; its class counts match PowerPyx exactly.",
+  "standoutNote": "Standout variants are listed as group counts only (PowerPyx). Individual standout names are not in a full public list yet, so add the ones you find as custom entries. gta.guide uses slightly different group names and gives two examples per group.",
+  "target": "200 of the 277 base models scanned with WAiNK count toward 100% completion."
+ },
+ "sources": [
+  {
+   "id": "gtaguide",
+   "name": "gta.guide: GTA 6 vehicles by class",
+   "url": "https://gta.guide/gta-6/guides/all-vehicles-by-class",
+   "checked": "Read Dec 6, 2026"
+  },
+  {
+   "id": "powerpyx",
+   "name": "PowerPyx: GTA 6 Collectible Guide (Progress Database)",
+   "url": "https://www.powerpyx.com/gta-6-collectible-guide-progress-database/",
+   "checked": "Read Dec 6, 2026"
+  },
+  {
+   "id": "gtabase",
+   "name": "GTABase: GTA 6 100% Completion Guide",
+   "url": "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist",
+   "checked": "Read Dec 6, 2026"
+  },
+  {
+   "id": "rockstar",
+   "name": "Rockstar Games: Grand Theft Auto VI out now",
+   "url": "https://www.rockstargames.com/VI/out-now",
+   "checked": "Released Nov 19, 2026 on PS5 and Xbox Series X|S"
+  }
+ ],
+ "classes": [
+  {
+   "name": "Supercars",
+   "group": "Cars",
+   "count": 9
+  },
+  {
+   "name": "Sports cars",
+   "group": "Cars",
+   "count": 13
+  },
+  {
+   "name": "Coupes",
+   "group": "Cars",
+   "count": 18
+  },
+  {
+   "name": "Sedans",
+   "group": "Cars",
+   "count": 29
+  },
+  {
+   "name": "Muscle cars",
+   "group": "Cars",
+   "count": 26
+  },
+  {
+   "name": "SUVs",
+   "group": "Cars",
+   "count": 23
+  },
+  {
+   "name": "Off-roaders",
+   "group": "Cars",
+   "count": 8
+  },
+  {
+   "name": "Pickups",
+   "group": "Cars",
+   "count": 17
+  },
+  {
+   "name": "Vans",
+   "group": "Cars",
+   "count": 14
+  },
+  {
+   "name": "Motorcycles, bicycles and quad bikes",
+   "group": "Bikes",
+   "count": 29
+  },
+  {
+   "name": "Boats and watercraft",
+   "group": "Watercraft",
+   "count": 28
+  },
+  {
+   "name": "Planes and helicopters",
+   "group": "Aircraft",
+   "count": 16
+  },
+  {
+   "name": "Trucks",
+   "group": "Service",
+   "count": 11
+  },
+  {
+   "name": "Utility vehicles",
+   "group": "Service",
+   "count": 9
+  },
+  {
+   "name": "Emergency services",
+   "group": "Service",
+   "count": 7
+  },
+  {
+   "name": "Military vehicles",
+   "group": "Service",
+   "count": 8
+  },
+  {
+   "name": "Industrial vehicles",
+   "group": "Service",
+   "count": 6
+  },
+  {
+   "name": "General-purpose vehicles",
+   "group": "Service",
+   "count": 6
+  }
+ ],
+ "vehicles": [
+  {
+   "id": "95-grotti-cheetah",
+   "name": "'95 Grotti Cheetah",
+   "cls": "Supercars",
+   "group": "Cars",
+   "tag": "Luxury",
+   "era": "Classic",
+   "decade": "1990s",
+   "make": "Grotti"
+  },
+  {
+   "id": "progen-emerus",
+   "name": "Progen Emerus",
+   "cls": "Supercars",
+   "group": "Cars",
+   "tag": "Hypercar",
+   "era": "Current",
+   "decade": "2010s",
+   "make": "Progen"
+  },
+  {
+   "id": "piccia-furia",
+   "name": "Piccia Furia",
+   "cls": "Supercars",
+   "group": "Cars",
+   "tag": "",
+   "era": "Current",
+   "decade": "2020s",
+   "make": "Piccia"
+  },
+  {
+   "id": "96-pegassi-infernus",
+   "name": "'96 Pegassi Infernus",
+   "cls": "Supercars",
+   "group": "Cars",
+   "tag": "Luxury",
+   "era": "Classic",
+   "decade": "1990s",
+   "make": "Pegassi"
+  },
+  {
+   "id": "grotti-itali-rsx",
+   "name": "Grotti Itali RSX",
+   "cls": "Supercars",
+   "group": "Cars",
+   "tag": "",
+   "era": "Current",
+   "decade": "2020s",
+   "make": "Grotti"
+  },
+  {
+   "id": "pegassi-tempesta",
+   "name": "Pegassi Tempesta",
+   "cls": "Supercars",
+   "group": "Cars",
+   "tag": "",
+   "era": "Modern",
+   "decade": "2010s",
+   "make": "Pegassi"
+  },
+  {
+   "id": "truffade-thrax",
+   "name": "Truffade Thrax",
+   "cls": "Supercars",
+   "group": "Cars",
+   "tag": "Hypercar",
+   "era": "Modern",
+   "decade": "2010s",
+   "make": "Truffade"
+  },
+  {
+   "id": "pegassi-vitello",
+   "name": "Pegassi Vitello",
+   "cls": "Supercars",
+   "group": "Cars",
+   "tag": "Hypercar",
+   "era": "Modern",
+   "decade": "2010s",
+   "make": "Pegassi"
+  },
+  {
+   "id": "granforma-zorrusso",
+   "name": "Granforma Zorrusso",
+   "cls": "Supercars",
+   "group": "Cars",
+   "tag": "",
+   "era": "Current",
+   "decade": "2010s",
+   "make": "Granforma"
+  },
+  {
+   "id": "bravado-banshee",
+   "name": "Bravado Banshee",
+   "cls": "Sports cars",
+   "group": "Cars",
+   "tag": "",
+   "era": "Modern",
+   "decade": "2000s",
+   "make": "Bravado"
+  },
+  {
+   "id": "grotti-carbonizzare",
+   "name": "Grotti Carbonizzare",
+   "cls": "Sports cars",
+   "group": "Cars",
+   "tag": "Convertible",
+   "era": "Modern",
+   "decade": "2010s",
+   "make": "Grotti"
+  },
+  {
+   "id": "pfister-comet-s2",
+   "name": "Pfister Comet S2",
+   "cls": "Sports cars",
+   "group": "Cars",
+   "tag": "Convertible",
+   "era": "Current",
+   "decade": "2020s",
+   "make": "Pfister"
+  },
+  {
+   "id": "88-pfister-comet",
+   "name": "'88 Pfister Comet",
+   "cls": "Sports cars",
+   "group": "Cars",
+   "tag": "",
+   "era": "Classic",
+   "decade": "1980s",
+   "make": "Pfister"
+  },
+  {
+   "id": "invetero-coquette",
+   "name": "Invetero Coquette",
+   "cls": "Sports cars",
+   "group": "Cars",
+   "tag": "",
+   "era": "Modern",
+   "decade": "2010s",
+   "make": "Invetero"
+  },
+  {
+   "id": "invetero-coquette-d10",
+   "name": "Invetero Coquette D10",
+   "cls": "Sports cars",
+   "group": "Cars",
+   "tag": "",
+   "era": "Current",
+   "decade": "2020s",
+   "make": "Invetero"
+  },
+  {
+   "id": "pfister-growler",
+   "name": "Pfister Growler",
+   "cls": "Sports cars",
+   "group": "Cars",
+   "tag": "Luxury",
+   "era": "Current",
+   "decade": "2020s",
+   "make": "Pfister"
+  },
+  {
+   "id": "64-declasse-mamba-gt",
+   "name": "'64 Declasse Mamba GT",
+   "cls": "Sports cars",
+   "group": "Cars",
+   "tag": "",
+   "era": "Retro",
+   "decade": "1960s",
+   "make": "Declasse"
+  },
+  {
+   "id": "pfister-neon",
+   "name": "Pfister Neon",
+   "cls": "Sports cars",
+   "group": "Cars",
+   "tag": "",
+   "era": "Current",
+   "decade": "2020s",
+   "make": "Pfister"
+  },
+  {
+   "id": "benefactor-schafter-v12",
+   "name": "Benefactor Schafter V12",
+   "cls": "Sports cars",
+   "group": "Cars",
+   "tag": "Luxury",
+   "era": "Modern",
+   "decade": "2000s",
+   "make": "Benefactor"
+  },
+  {
+   "id": "85-bermacht-sentinel",
+   "name": "'85 Übermacht Sentinel",
+   "cls": "Sports cars",
+   "group": "Cars",
+   "tag": "Convertible",
+   "era": "Classic",
+   "decade": "1980s",
+   "make": "Übermacht"
+  },
+  {
+   "id": "emperor-sultan",
+   "name": "Emperor Sultan",
+   "cls": "Sports cars",
+   "group": "Cars",
+   "tag": "",
+   "era": "Modern",
+   "decade": "2000s",
+   "make": "Emperor"
+  },
+  {
+   "id": "reynolds-kit-car",
+   "name": "Reynolds Kit Car",
+   "cls": "Sports cars",
+   "group": "Cars",
+   "tag": "Ultimate Edition purchase reward",
+   "era": "Retro",
+   "decade": "1960s",
+   "make": "Reynolds"
+  },
+  {
+   "id": "declasse-akane",
+   "name": "Declasse Akane",
+   "cls": "Coupes",
+   "group": "Cars",
+   "tag": "Compact",
+   "era": "Modern",
+   "decade": "2010s",
+   "make": "Declasse"
+  },
+  {
+   "id": "bermacht-apoc",
+   "name": "Übermacht APOC",
+   "cls": "Coupes",
+   "group": "Cars",
+   "tag": "Convertible",
+   "era": "Modern",
+   "decade": "2000s",
+   "make": "Übermacht"
+  },
+  {
+   "id": "93-dundreary-arcturus",
+   "name": "'93 Dundreary Arcturus",
+   "cls": "Coupes",
+   "group": "Cars",
+   "tag": "",
+   "era": "Classic",
+   "decade": "1990s",
+   "make": "Dundreary"
+  },
+  {
+   "id": "85-dinka-blista",
+   "name": "'85 Dinka Blista",
+   "cls": "Coupes",
+   "group": "Cars",
+   "tag": "Compact",
+   "era": "Classic",
+   "decade": "1980s",
+   "make": "Dinka"
+  },
+  {
+   "id": "bermacht-cypher",
+   "name": "Übermacht Cypher",
+   "cls": "Coupes",
+   "group": "Cars",
+   "tag": "Sports car",
+   "era": "Current",
+   "decade": "2020s",
+   "make": "Übermacht"
+  },
+  {
+   "id": "obey-8f-drafter",
+   "name": "Obey 8F Drafter",
+   "cls": "Coupes",
+   "group": "Cars",
+   "tag": "Sports car",
+   "era": "Modern",
+   "decade": "2010s",
+   "make": "Obey"
+  },
+  {
+   "id": "90-annis-elegy",
+   "name": "'90 Annis Elegy",
+   "cls": "Coupes",
+   "group": "Cars",
+   "tag": "Sports car",
+   "era": "Classic",
+   "decade": "1990s",
+   "make": "Annis"
+  },
+  {
+   "id": "fathom-fr36",
+   "name": "Fathom FR36",
+   "cls": "Coupes",
+   "group": "Cars",
+   "tag": "Sports car",
+   "era": "Modern",
+   "decade": "2000s",
+   "make": "Fathom"
+  },
+  {
+   "id": "85-karin-futo",
+   "name": "'85 Karin Futo",
+   "cls": "Coupes",
+   "group": "Cars",
+   "tag": "Sports car",
+   "era": "Classic",
+   "decade": "1980s",
+   "make": "Karin"
+  },
+  {
+   "id": "32-vapid-hustler",
+   "name": "'32 Vapid Hustler",
+   "cls": "Coupes",
+   "group": "Cars",
+   "tag": "Muscle car",
+   "era": "Vintage",
+   "decade": "1930s",
+   "make": "Vapid"
+  },
+  {
+   "id": "90-willard-lasso",
+   "name": "'90 Willard Lasso",
+   "cls": "Coupes",
+   "group": "Cars",
+   "tag": "Convertible",
+   "era": "Classic",
+   "decade": "1990s",
+   "make": "Willard"
+  },
+  {
+   "id": "ascot-paragon",
+   "name": "Ascot Paragon",
+   "cls": "Coupes",
+   "group": "Cars",
+   "tag": "Luxury",
+   "era": "Current",
+   "decade": "2010s",
+   "make": "Ascot"
+  },
+  {
+   "id": "maibatsu-penumbra",
+   "name": "Maibatsu Penumbra",
+   "cls": "Coupes",
+   "group": "Cars",
+   "tag": "Sports car",
+   "era": "Modern",
+   "decade": "2000s",
+   "make": "Maibatsu"
+  },
+  {
+   "id": "97-maibatsu-penumbra-ff",
+   "name": "'97 Maibatsu Penumbra FF",
+   "cls": "Coupes",
+   "group": "Cars",
+   "tag": "Sports car",
+   "era": "Classic",
+   "decade": "1990s",
+   "make": "Maibatsu"
+  },
+  {
+   "id": "82-imponte-ruiner",
+   "name": "'82 Imponte Ruiner",
+   "cls": "Coupes",
+   "group": "Cars",
+   "tag": "Muscle car",
+   "era": "Classic",
+   "decade": "1980s",
+   "make": "Imponte"
+  },
+  {
+   "id": "benefactor-schutzen",
+   "name": "Benefactor Schutzen",
+   "cls": "Coupes",
+   "group": "Cars",
+   "tag": "Convertible",
+   "era": "Modern",
+   "decade": "2010s",
+   "make": "Benefactor"
+  },
+  {
+   "id": "emperor-vectre",
+   "name": "Emperor Vectre",
+   "cls": "Coupes",
+   "group": "Cars",
+   "tag": "Sports car",
+   "era": "Current",
+   "decade": "2020s",
+   "make": "Emperor"
+  },
+  {
+   "id": "buckingham-windsor-drop",
+   "name": "Buckingham Windsor Drop",
+   "cls": "Coupes",
+   "group": "Cars",
+   "tag": "",
+   "era": "Current",
+   "decade": "2010s",
+   "make": "Buckingham"
+  },
+  {
+   "id": "obey-animus",
+   "name": "Obey Animus",
+   "cls": "Sedans",
+   "group": "Cars",
+   "tag": "Luxury",
+   "era": "Current",
+   "decade": "2020s",
+   "make": "Obey"
+  },
+  {
+   "id": "karin-asterope-gz",
+   "name": "Karin Asterope GZ",
+   "cls": "Sedans",
+   "group": "Cars",
+   "tag": "",
+   "era": "Modern",
+   "decade": "2000s",
+   "make": "Karin"
+  },
+  {
+   "id": "bravado-bogan",
+   "name": "Bravado Bogan",
+   "cls": "Sedans",
+   "group": "Cars",
+   "tag": "",
+   "era": "Modern",
+   "decade": "2000s",
+   "make": "Bravado"
+  },
+  {
+   "id": "07-bravado-buffalo",
+   "name": "'07 Bravado Buffalo",
+   "cls": "Sedans",
+   "group": "Cars",
+   "tag": "Sports car",
+   "era": "Modern",
+   "decade": "2000s",
+   "make": "Bravado"
+  },
+  {
+   "id": "19-bravado-buffalo",
+   "name": "'19 Bravado Buffalo",
+   "cls": "Sedans",
+   "group": "Cars",
+   "tag": "Sports car",
+   "era": "Current",
+   "decade": "2010s",
+   "make": "Bravado"
+  },
+  {
+   "id": "dinka-chavos-xs",
+   "name": "Dinka Chavos XS",
+   "cls": "Sedans",
+   "group": "Cars",
+   "tag": "",
+   "era": "Current",
+   "decade": "2010s",
+   "make": "Dinka"
+  },
+  {
+   "id": "85-albany-emperor",
+   "name": "'85 Albany Emperor",
+   "cls": "Sedans",
+   "group": "Cars",
+   "tag": "",
+   "era": "Classic",
+   "decade": "1980s",
+   "make": "Albany"
+  },
+  {
+   "id": "98-karin-feroci",
+   "name": "'98 Karin Feroci",
+   "cls": "Sedans",
+   "group": "Cars",
+   "tag": "Sports car",
+   "era": "Classic",
+   "decade": "1990s",
+   "make": "Karin"
+  },
+  {
+   "id": "bf-greta",
+   "name": "BF Greta",
+   "cls": "Sedans",
+   "group": "Cars",
+   "tag": "",
+   "era": "Modern",
+   "decade": "2010s",
+   "make": "BF"
+  },
+  {
+   "id": "92-willard-grouse",
+   "name": "'92 Willard Grouse",
+   "cls": "Sedans",
+   "group": "Cars",
+   "tag": "",
+   "era": "Classic",
+   "decade": "1990s",
+   "make": "Willard"
+  },
+  {
+   "id": "80-declasse-impaler",
+   "name": "'80 Declasse Impaler",
+   "cls": "Sedans",
+   "group": "Cars",
+   "tag": "Muscle car",
+   "era": "Classic",
+   "decade": "1980s",
+   "make": "Declasse"
+  },
+  {
+   "id": "20-declasse-impaler",
+   "name": "'20 Declasse Impaler",
+   "cls": "Sedans",
+   "group": "Cars",
+   "tag": "",
+   "era": "Modern",
+   "decade": "2020s",
+   "make": "Declasse"
+  },
+  {
+   "id": "95-declasse-impaler-sz",
+   "name": "'95 Declasse Impaler SZ",
+   "cls": "Sedans",
+   "group": "Cars",
+   "tag": "Muscle car",
+   "era": "Classic",
+   "decade": "1990s",
+   "make": "Declasse"
+  },
+  {
+   "id": "karin-intruder",
+   "name": "Karin Intruder",
+   "cls": "Sedans",
+   "group": "Cars",
+   "tag": "Sports car",
+   "era": "Modern",
+   "decade": "2000s",
+   "make": "Karin"
+  },
+  {
+   "id": "ocelot-jugular",
+   "name": "Ocelot Jugular",
+   "cls": "Sedans",
+   "group": "Cars",
+   "tag": "Sports car",
+   "era": "Modern",
+   "decade": "2010s",
+   "make": "Ocelot"
+  },
+  {
+   "id": "vapid-lowline",
+   "name": "Vapid Lowline",
+   "cls": "Sedans",
+   "group": "Cars",
+   "tag": "Sports car",
+   "era": "Modern",
+   "decade": "2010s",
+   "make": "Vapid"
+  },
+  {
+   "id": "71-declasse-parkland",
+   "name": "'71 Declasse Parkland",
+   "cls": "Sedans",
+   "group": "Cars",
+   "tag": "Wagon",
+   "era": "Retro",
+   "decade": "1970s",
+   "make": "Declasse"
+  },
+  {
+   "id": "schyster-pmp-700",
+   "name": "Schyster PMP 700",
+   "cls": "Sedans",
+   "group": "Cars",
+   "tag": "Luxury",
+   "era": "Current",
+   "decade": "2010s",
+   "make": "Schyster"
+  },
+  {
+   "id": "albany-primo",
+   "name": "Albany Primo",
+   "cls": "Sedans",
+   "group": "Cars",
+   "tag": "",
+   "era": "Modern",
+   "decade": "2000s",
+   "make": "Albany"
+  },
+  {
+   "id": "coil-raiden",
+   "name": "Coil Raiden",
+   "cls": "Sedans",
+   "group": "Cars",
+   "tag": "",
+   "era": "Modern",
+   "decade": "2010s",
+   "make": "Coil"
+  },
+  {
+   "id": "benefactor-schafter-s",
+   "name": "Benefactor Schafter S",
+   "cls": "Sedans",
+   "group": "Cars",
+   "tag": "Sports car",
+   "era": "Modern",
+   "decade": "2010s",
+   "make": "Benefactor"
+  },
+  {
+   "id": "98-vapid-stanier",
+   "name": "'98 Vapid Stanier",
+   "cls": "Sedans",
+   "group": "Cars",
+   "tag": "Muscle car",
+   "era": "Classic",
+   "decade": "1990s",
+   "make": "Vapid"
+  },
+  {
+   "id": "vapid-stanier-g2",
+   "name": "Vapid Stanier G2",
+   "cls": "Sedans",
+   "group": "Cars",
+   "tag": "Muscle car",
+   "era": "Modern",
+   "decade": "2000s",
+   "make": "Vapid"
+  },
+  {
+   "id": "dinka-sugoi",
+   "name": "Dinka Sugoi",
+   "cls": "Sedans",
+   "group": "Cars",
+   "tag": "Sports car",
+   "era": "Modern",
+   "decade": "2020s",
+   "make": "Dinka"
+  },
+  {
+   "id": "61-sirius-sungrazer",
+   "name": "'61 Sirius Sungrazer",
+   "cls": "Sedans",
+   "group": "Cars",
+   "tag": "",
+   "era": "Retro",
+   "decade": "1960s",
+   "make": "Sirius"
+  },
+  {
+   "id": "obey-tailgater-s",
+   "name": "Obey Tailgater S",
+   "cls": "Sedans",
+   "group": "Cars",
+   "tag": "Luxury",
+   "era": "Modern",
+   "decade": "2010s",
+   "make": "Obey"
+  },
+  {
+   "id": "willard-transient",
+   "name": "Willard Transient",
+   "cls": "Sedans",
+   "group": "Cars",
+   "tag": "",
+   "era": "Current",
+   "decade": "2010s",
+   "make": "Willard"
+  },
+  {
+   "id": "albany-v-str",
+   "name": "Albany V-STR",
+   "cls": "Sedans",
+   "group": "Cars",
+   "tag": "Sports car",
+   "era": "Modern",
+   "decade": "2010s",
+   "make": "Albany"
+  },
+  {
+   "id": "85-schyster-woodland",
+   "name": "'85 Schyster Woodland",
+   "cls": "Sedans",
+   "group": "Cars",
+   "tag": "Wagon",
+   "era": "Classic",
+   "decade": "1980s",
+   "make": "Schyster"
+  },
+  {
+   "id": "65-albany-buccaneer",
+   "name": "'65 Albany Buccaneer",
+   "cls": "Muscle cars",
+   "group": "Cars",
+   "tag": "",
+   "era": "Retro",
+   "decade": "1960s",
+   "make": "Albany"
+  },
+  {
+   "id": "55-declasse-bobcat-500",
+   "name": "'55 Declasse Bobcat 500",
+   "cls": "Muscle cars",
+   "group": "Cars",
+   "tag": "Pickup",
+   "era": "Retro",
+   "decade": "1950s",
+   "make": "Declasse"
+  },
+  {
+   "id": "72-declasse-tulip",
+   "name": "'72 Declasse Tulip",
+   "cls": "Muscle cars",
+   "group": "Cars",
+   "tag": "",
+   "era": "Retro",
+   "decade": "1970s",
+   "make": "Declasse"
+  },
+  {
+   "id": "65-dundreary-chino",
+   "name": "'65 Dundreary Chino",
+   "cls": "Muscle cars",
+   "group": "Cars",
+   "tag": "",
+   "era": "Retro",
+   "decade": "1960s",
+   "make": "Dundreary"
+  },
+  {
+   "id": "64-invetero-coquette",
+   "name": "'64 Invetero Coquette",
+   "cls": "Muscle cars",
+   "group": "Cars",
+   "tag": "Sports car",
+   "era": "Retro",
+   "decade": "1960s",
+   "make": "Invetero"
+  },
+  {
+   "id": "vapid-dominator",
+   "name": "Vapid Dominator",
+   "cls": "Muscle cars",
+   "group": "Cars",
+   "tag": "",
+   "era": "Modern",
+   "decade": "2000s",
+   "make": "Vapid"
+  },
+  {
+   "id": "vapid-dominator-asp",
+   "name": "Vapid Dominator ASP",
+   "cls": "Muscle cars",
+   "group": "Cars",
+   "tag": "",
+   "era": "Modern",
+   "decade": "2000s",
+   "make": "Vapid"
+  },
+  {
+   "id": "vapid-dominator-gt",
+   "name": "Vapid Dominator GT",
+   "cls": "Muscle cars",
+   "group": "Cars",
+   "tag": "Convertible",
+   "era": "Modern",
+   "decade": "2020s",
+   "make": "Vapid"
+  },
+  {
+   "id": "65-vapid-dominator",
+   "name": "'65 Vapid Dominator",
+   "cls": "Muscle cars",
+   "group": "Cars",
+   "tag": "Convertible",
+   "era": "Retro",
+   "decade": "1960s",
+   "make": "Vapid"
+  },
+  {
+   "id": "59-albany-devanity",
+   "name": "'59 Albany Devanity",
+   "cls": "Muscle cars",
+   "group": "Cars",
+   "tag": "",
+   "era": "Retro",
+   "decade": "1950s",
+   "make": "Albany"
+  },
+  {
+   "id": "70-vapid-ganado",
+   "name": "'70 Vapid Ganado",
+   "cls": "Muscle cars",
+   "group": "Cars",
+   "tag": "Pickup",
+   "era": "Retro",
+   "decade": "1970s",
+   "make": "Vapid"
+  },
+  {
+   "id": "bravado-gauntlet-hellfire",
+   "name": "Bravado Gauntlet Hellfire",
+   "cls": "Muscle cars",
+   "group": "Cars",
+   "tag": "Sports car",
+   "era": "Modern",
+   "decade": "2010s",
+   "make": "Bravado"
+  },
+  {
+   "id": "69-bravado-gauntlet-custom",
+   "name": "'69 Bravado Gauntlet Custom",
+   "cls": "Muscle cars",
+   "group": "Cars",
+   "tag": "",
+   "era": "Retro",
+   "decade": "1960s",
+   "make": "Bravado"
+  },
+  {
+   "id": "50-albany-hermes",
+   "name": "'50 Albany Hermes",
+   "cls": "Muscle cars",
+   "group": "Cars",
+   "tag": "",
+   "era": "Retro",
+   "decade": "1950s",
+   "make": "Albany"
+  },
+  {
+   "id": "77-albany-manana",
+   "name": "'77 Albany Manana",
+   "cls": "Muscle cars",
+   "group": "Cars",
+   "tag": "Convertible",
+   "era": "Classic",
+   "decade": "1970s",
+   "make": "Albany"
+  },
+  {
+   "id": "77-imponte-phoenix",
+   "name": "'77 Imponte Phoenix",
+   "cls": "Muscle cars",
+   "group": "Cars",
+   "tag": "",
+   "era": "Classic",
+   "decade": "1970s",
+   "make": "Imponte"
+  },
+  {
+   "id": "72-declasse-picador",
+   "name": "'72 Declasse Picador",
+   "cls": "Muscle cars",
+   "group": "Cars",
+   "tag": "Pickup",
+   "era": "Retro",
+   "decade": "1970s",
+   "make": "Declasse"
+  },
+  {
+   "id": "56-vapid-slamvan",
+   "name": "'56 Vapid Slamvan",
+   "cls": "Muscle cars",
+   "group": "Cars",
+   "tag": "Pickup",
+   "era": "Retro",
+   "decade": "1950s",
+   "make": "Vapid"
+  },
+  {
+   "id": "68-classique-stallion",
+   "name": "'68 Classique Stallion",
+   "cls": "Muscle cars",
+   "group": "Cars",
+   "tag": "",
+   "era": "Retro",
+   "decade": "1960s",
+   "make": "Classique"
+  },
+  {
+   "id": "78-declasse-tulip-m-100",
+   "name": "'78 Declasse Tulip M-100",
+   "cls": "Muscle cars",
+   "group": "Cars",
+   "tag": "",
+   "era": "Classic",
+   "decade": "1970s",
+   "make": "Declasse"
+  },
+  {
+   "id": "74-declasse-vamos",
+   "name": "'74 Declasse Vamos",
+   "cls": "Muscle cars",
+   "group": "Cars",
+   "tag": "",
+   "era": "Retro",
+   "decade": "1970s",
+   "make": "Declasse"
+  },
+  {
+   "id": "declasse-vigero-zx-convertible",
+   "name": "Declasse Vigero ZX Convertible",
+   "cls": "Muscle cars",
+   "group": "Cars",
+   "tag": "",
+   "era": "Current",
+   "decade": "2010s",
+   "make": "Declasse"
+  },
+  {
+   "id": "67-declasse-yosemite",
+   "name": "'67 Declasse Yosemite",
+   "cls": "Muscle cars",
+   "group": "Cars",
+   "tag": "Pickup",
+   "era": "Retro",
+   "decade": "1960s",
+   "make": "Declasse"
+  },
+  {
+   "id": "72-schyster-deviant",
+   "name": "'72 Schyster Deviant",
+   "cls": "Muscle cars",
+   "group": "Cars",
+   "tag": "Ultimate Edition purchase reward",
+   "era": "Retro",
+   "decade": "1970s",
+   "make": "Schyster"
+  },
+  {
+   "id": "67-sirius-transgressor",
+   "name": "'67 Sirius Transgressor",
+   "cls": "Muscle cars",
+   "group": "Cars",
+   "tag": "Ultimate Edition purchase reward",
+   "era": "Retro",
+   "decade": "1960s",
+   "make": "Sirius"
+  },
+  {
+   "id": "55-vapid-stanier-luxury",
+   "name": "'55 Vapid Stanier Luxury",
+   "cls": "Muscle cars",
+   "group": "Cars",
+   "tag": "Vintage Vice City bundle reward",
+   "era": "Retro",
+   "decade": "1950s",
+   "make": "Vapid"
+  },
+  {
+   "id": "vapid-aleutian",
+   "name": "Vapid Aleutian",
+   "cls": "SUVs",
+   "group": "Cars",
+   "tag": "",
+   "era": "Current",
+   "decade": "2010s",
+   "make": "Vapid"
+  },
+  {
+   "id": "karin-allander",
+   "name": "Karin Allander",
+   "cls": "SUVs",
+   "group": "Cars",
+   "tag": "",
+   "era": "Current",
+   "decade": "2010s",
+   "make": "Karin"
+  },
+  {
+   "id": "pfister-astron",
+   "name": "Pfister Astron",
+   "cls": "SUVs",
+   "group": "Cars",
+   "tag": "Sports car",
+   "era": "Current",
+   "decade": "2020s",
+   "make": "Pfister"
+  },
+  {
+   "id": "gallivanter-baller",
+   "name": "Gallivanter Baller",
+   "cls": "SUVs",
+   "group": "Cars",
+   "tag": "Sports car",
+   "era": "Modern",
+   "decade": "2010s",
+   "make": "Gallivanter"
+  },
+  {
+   "id": "gallivanter-baller-st-d",
+   "name": "Gallivanter Baller ST-D",
+   "cls": "SUVs",
+   "group": "Cars",
+   "tag": "Luxury",
+   "era": "Current",
+   "decade": "2020s",
+   "make": "Gallivanter"
+  },
+  {
+   "id": "albany-cavalcade-xl",
+   "name": "Albany Cavalcade XL",
+   "cls": "SUVs",
+   "group": "Cars",
+   "tag": "Luxury",
+   "era": "Current",
+   "decade": "2020s",
+   "make": "Albany"
+  },
+  {
+   "id": "82-canis-crawler",
+   "name": "'82 Canis Crawler",
+   "cls": "SUVs",
+   "group": "Cars",
+   "tag": "Off-road",
+   "era": "Classic",
+   "decade": "1980s",
+   "make": "Canis"
+  },
+  {
+   "id": "bravado-dorado",
+   "name": "Bravado Dorado",
+   "cls": "SUVs",
+   "group": "Cars",
+   "tag": "",
+   "era": "Modern",
+   "decade": "2000s",
+   "make": "Bravado"
+  },
+  {
+   "id": "benefactor-dubsta",
+   "name": "Benefactor Dubsta",
+   "cls": "SUVs",
+   "group": "Cars",
+   "tag": "Luxury",
+   "era": "Modern",
+   "decade": "2000s",
+   "make": "Benefactor"
+  },
+  {
+   "id": "declasse-granger",
+   "name": "Declasse Granger",
+   "cls": "SUVs",
+   "group": "Cars",
+   "tag": "",
+   "era": "Modern",
+   "decade": "2000s",
+   "make": "Declasse"
+  },
+  {
+   "id": "declasse-granger-3600lx",
+   "name": "Declasse Granger 3600LX",
+   "cls": "SUVs",
+   "group": "Cars",
+   "tag": "",
+   "era": "Modern",
+   "decade": "2010s",
+   "make": "Declasse"
+  },
+  {
+   "id": "bravado-gresley-xt",
+   "name": "Bravado Gresley XT",
+   "cls": "SUVs",
+   "group": "Cars",
+   "tag": "",
+   "era": "Current",
+   "decade": "2010s",
+   "make": "Bravado"
+  },
+  {
+   "id": "95-annis-hellion",
+   "name": "'95 Annis Hellion",
+   "cls": "SUVs",
+   "group": "Cars",
+   "tag": "Off-road",
+   "era": "Classic",
+   "decade": "1990s",
+   "make": "Annis"
+  },
+  {
+   "id": "buckingham-jubilee",
+   "name": "Buckingham Jubilee",
+   "cls": "SUVs",
+   "group": "Cars",
+   "tag": "Luxury",
+   "era": "Current",
+   "decade": "2020s",
+   "make": "Buckingham"
+  },
+  {
+   "id": "canis-kamacho",
+   "name": "Canis Kamacho",
+   "cls": "SUVs",
+   "group": "Cars",
+   "tag": "Off-road",
+   "era": "Modern",
+   "decade": "2010s",
+   "make": "Canis"
+  },
+  {
+   "id": "dundreary-landstalker-xl",
+   "name": "Dundreary Landstalker XL",
+   "cls": "SUVs",
+   "group": "Cars",
+   "tag": "Luxury",
+   "era": "Current",
+   "decade": "2020s",
+   "make": "Dundreary"
+  },
+  {
+   "id": "canis-mesa",
+   "name": "Canis Mesa",
+   "cls": "SUVs",
+   "group": "Cars",
+   "tag": "Off-road",
+   "era": "Current",
+   "decade": "2020s",
+   "make": "Canis"
+  },
+  {
+   "id": "vapid-montagne",
+   "name": "Vapid Montagne",
+   "cls": "SUVs",
+   "group": "Cars",
+   "tag": "",
+   "era": "Current",
+   "decade": "2010s",
+   "make": "Vapid"
+  },
+  {
+   "id": "vapid-montagne-xl",
+   "name": "Vapid Montagne XL",
+   "cls": "SUVs",
+   "group": "Cars",
+   "tag": "",
+   "era": "Modern",
+   "decade": "2000s",
+   "make": "Vapid"
+  },
+  {
+   "id": "bermacht-rebla-gts",
+   "name": "Übermacht Rebla GTS",
+   "cls": "SUVs",
+   "group": "Cars",
+   "tag": "Luxury",
+   "era": "Current",
+   "decade": "2010s",
+   "make": "Übermacht"
+  },
+  {
+   "id": "pegassi-toros",
+   "name": "Pegassi Toros",
+   "cls": "SUVs",
+   "group": "Cars",
+   "tag": "Sports car",
+   "era": "Current",
+   "decade": "2010s",
+   "make": "Pegassi"
+  },
+  {
+   "id": "benefactor-xls",
+   "name": "Benefactor XLS",
+   "cls": "SUVs",
+   "group": "Cars",
+   "tag": "Luxury",
+   "era": "Modern",
+   "decade": "2010s",
+   "make": "Benefactor"
+  },
+  {
+   "id": "70-vapid-riata-off-road",
+   "name": "'70 Vapid Riata Off-road",
+   "cls": "SUVs",
+   "group": "Cars",
+   "tag": "Ultimate Edition purchase reward",
+   "era": "Retro",
+   "decade": "1970s",
+   "make": "Vapid"
+  },
+  {
+   "id": "77-bf-bandito",
+   "name": "'77 BF Bandito",
+   "cls": "Off-roaders",
+   "group": "Cars",
+   "tag": "",
+   "era": "Classic",
+   "decade": "1970s",
+   "make": "BF"
+  },
+  {
+   "id": "67-vapid-dominator-buggy",
+   "name": "'67 Vapid Dominator Buggy",
+   "cls": "Off-roaders",
+   "group": "Cars",
+   "tag": "",
+   "era": "Retro",
+   "decade": "1960s",
+   "make": "Vapid"
+  },
+  {
+   "id": "mer-can-blast",
+   "name": "Mer-Can Blast",
+   "cls": "Off-roaders",
+   "group": "Cars",
+   "tag": "",
+   "era": "Modern",
+   "decade": "2020s",
+   "make": "Mer-Can"
+  },
+  {
+   "id": "73-bf-injection",
+   "name": "'73 BF Injection",
+   "cls": "Off-roaders",
+   "group": "Cars",
+   "tag": "",
+   "era": "Retro",
+   "decade": "1970s",
+   "make": "BF"
+  },
+  {
+   "id": "vapid-marshall",
+   "name": "Vapid Marshall",
+   "cls": "Off-roaders",
+   "group": "Cars",
+   "tag": "",
+   "era": "Current",
+   "decade": "2020s",
+   "make": "Vapid"
+  },
+  {
+   "id": "mer-can-outlaw",
+   "name": "Mer-Can Outlaw",
+   "cls": "Off-roaders",
+   "group": "Cars",
+   "tag": "",
+   "era": "Current",
+   "decade": "2010s",
+   "make": "Mer-Can"
+  },
+  {
+   "id": "bravado-swamp-blaster",
+   "name": "Bravado Swamp Blaster",
+   "cls": "Off-roaders",
+   "group": "Cars",
+   "tag": "",
+   "era": "Modern",
+   "decade": "2000s",
+   "make": "Bravado"
+  },
+  {
+   "id": "hvy-wastelander",
+   "name": "HVY Wastelander",
+   "cls": "Off-roaders",
+   "group": "Cars",
+   "tag": "",
+   "era": "Modern",
+   "decade": "2010s",
+   "make": "HVY"
+  },
+  {
+   "id": "bravado-bison",
+   "name": "Bravado Bison",
+   "cls": "Pickups",
+   "group": "Cars",
+   "tag": "",
+   "era": "Modern",
+   "decade": "2000s",
+   "make": "Bravado"
+  },
+  {
+   "id": "bravado-bison-1800",
+   "name": "Bravado Bison 1800",
+   "cls": "Pickups",
+   "group": "Cars",
+   "tag": "",
+   "era": "Classic",
+   "decade": "1990s",
+   "make": "Bravado"
+  },
+  {
+   "id": "bravado-bison-3800",
+   "name": "Bravado Bison 3800",
+   "cls": "Pickups",
+   "group": "Cars",
+   "tag": "",
+   "era": "Current",
+   "decade": "2010s",
+   "make": "Bravado"
+  },
+  {
+   "id": "95-bravado-bison-900",
+   "name": "'95 Bravado Bison 900",
+   "cls": "Pickups",
+   "group": "Cars",
+   "tag": "",
+   "era": "Classic",
+   "decade": "1990s",
+   "make": "Bravado"
+  },
+  {
+   "id": "84-declasse-bobcat-xl",
+   "name": "'84 Declasse Bobcat XL",
+   "cls": "Pickups",
+   "group": "Cars",
+   "tag": "",
+   "era": "Classic",
+   "decade": "1980s",
+   "make": "Declasse"
+  },
+  {
+   "id": "vapid-caracara-4x4",
+   "name": "Vapid Caracara 4x4",
+   "cls": "Pickups",
+   "group": "Cars",
+   "tag": "",
+   "era": "Modern",
+   "decade": "2010s",
+   "make": "Vapid"
+  },
+  {
+   "id": "karin-contender",
+   "name": "Karin Contender",
+   "cls": "Pickups",
+   "group": "Cars",
+   "tag": "",
+   "era": "Modern",
+   "decade": "2010s",
+   "make": "Karin"
+  },
+  {
+   "id": "vapid-montagne-pickup",
+   "name": "Vapid Montagne Pickup",
+   "cls": "Pickups",
+   "group": "Cars",
+   "tag": "",
+   "era": "Modern",
+   "decade": "2010s",
+   "make": "Vapid"
+  },
+  {
+   "id": "86-declasse-rancher",
+   "name": "'86 Declasse Rancher",
+   "cls": "Pickups",
+   "group": "Cars",
+   "tag": "",
+   "era": "Classic",
+   "decade": "1980s",
+   "make": "Declasse"
+  },
+  {
+   "id": "84-karin-rebel",
+   "name": "'84 Karin Rebel",
+   "cls": "Pickups",
+   "group": "Cars",
+   "tag": "",
+   "era": "Classic",
+   "decade": "1980s",
+   "make": "Karin"
+  },
+  {
+   "id": "vapid-reclaimer",
+   "name": "Vapid Reclaimer",
+   "cls": "Pickups",
+   "group": "Cars",
+   "tag": "",
+   "era": "Current",
+   "decade": "2010s",
+   "make": "Vapid"
+  },
+  {
+   "id": "70-vapid-reclaimer",
+   "name": "'70 Vapid Reclaimer",
+   "cls": "Pickups",
+   "group": "Cars",
+   "tag": "",
+   "era": "Retro",
+   "decade": "1970s",
+   "make": "Vapid"
+  },
+  {
+   "id": "vapid-riata",
+   "name": "Vapid Riata",
+   "cls": "Pickups",
+   "group": "Cars",
+   "tag": "",
+   "era": "Modern",
+   "decade": "2010s",
+   "make": "Vapid"
+  },
+  {
+   "id": "vapid-sandking-xl",
+   "name": "Vapid Sandking XL",
+   "cls": "Pickups",
+   "group": "Cars",
+   "tag": "",
+   "era": "Modern",
+   "decade": "2010s",
+   "make": "Vapid"
+  },
+  {
+   "id": "vapid-sandking-xt",
+   "name": "Vapid Sandking XT",
+   "cls": "Pickups",
+   "group": "Cars",
+   "tag": "",
+   "era": "Current",
+   "decade": "2020s",
+   "make": "Vapid"
+  },
+  {
+   "id": "81-declasse-walton",
+   "name": "'81 Declasse Walton",
+   "cls": "Pickups",
+   "group": "Cars",
+   "tag": "",
+   "era": "Classic",
+   "decade": "1980s",
+   "make": "Declasse"
+  },
+  {
+   "id": "declasse-yosemite-1500",
+   "name": "Declasse Yosemite 1500",
+   "cls": "Pickups",
+   "group": "Cars",
+   "tag": "",
+   "era": "Modern",
+   "decade": "2000s",
+   "make": "Declasse"
+  },
+  {
+   "id": "brute-boxville",
+   "name": "Brute Boxville",
+   "cls": "Vans",
+   "group": "Cars",
+   "tag": "Commercial vehicle",
+   "era": "Modern",
+   "decade": "2000s",
+   "make": "Brute"
+  },
+  {
+   "id": "98-declasse-burrito",
+   "name": "'98 Declasse Burrito",
+   "cls": "Vans",
+   "group": "Cars",
+   "tag": "Commercial vehicle",
+   "era": "Classic",
+   "decade": "1990s",
+   "make": "Declasse"
+  },
+  {
+   "id": "78-osprey-journey",
+   "name": "'78 Osprey Journey",
+   "cls": "Vans",
+   "group": "Cars",
+   "tag": "Motorhome",
+   "era": "Classic",
+   "decade": "1970s",
+   "make": "Osprey"
+  },
+  {
+   "id": "83-willard-moocher",
+   "name": "'83 Willard Moocher",
+   "cls": "Vans",
+   "group": "Cars",
+   "tag": "Motorhome",
+   "era": "Classic",
+   "decade": "1980s",
+   "make": "Willard"
+  },
+  {
+   "id": "vapid-rumpo",
+   "name": "Vapid Rumpo",
+   "cls": "Vans",
+   "group": "Cars",
+   "tag": "Commercial vehicle",
+   "era": "Modern",
+   "decade": "2000s",
+   "make": "Vapid"
+  },
+  {
+   "id": "vapid-shifter",
+   "name": "Vapid Shifter",
+   "cls": "Vans",
+   "group": "Cars",
+   "tag": "Commercial vehicle",
+   "era": "Current",
+   "decade": "2020s",
+   "make": "Vapid"
+  },
+  {
+   "id": "vapid-shuttle",
+   "name": "Vapid Shuttle",
+   "cls": "Vans",
+   "group": "Cars",
+   "tag": "Minibus",
+   "era": "Current",
+   "decade": "2010s",
+   "make": "Vapid"
+  },
+  {
+   "id": "bravado-sojourn",
+   "name": "Bravado Sojourn",
+   "cls": "Vans",
+   "group": "Cars",
+   "tag": "Minivan",
+   "era": "Modern",
+   "decade": "2010s",
+   "make": "Bravado"
+  },
+  {
+   "id": "vapid-speedo",
+   "name": "Vapid Speedo",
+   "cls": "Vans",
+   "group": "Cars",
+   "tag": "Commercial vehicle",
+   "era": "Current",
+   "decade": "2010s",
+   "make": "Vapid"
+  },
+  {
+   "id": "benefactor-spritz",
+   "name": "Benefactor Spritz",
+   "cls": "Vans",
+   "group": "Cars",
+   "tag": "Minibus",
+   "era": "Current",
+   "decade": "2010s",
+   "make": "Benefactor"
+  },
+  {
+   "id": "95-willard-trotter",
+   "name": "'95 Willard Trotter",
+   "cls": "Vans",
+   "group": "Cars",
+   "tag": "Motorhome",
+   "era": "Classic",
+   "decade": "1990s",
+   "make": "Willard"
+  },
+  {
+   "id": "karin-vivanite",
+   "name": "Karin Vivanite",
+   "cls": "Vans",
+   "group": "Cars",
+   "tag": "Minivan",
+   "era": "Current",
+   "decade": "2020s",
+   "make": "Karin"
+  },
+  {
+   "id": "74-bravado-youga",
+   "name": "'74 Bravado Youga",
+   "cls": "Vans",
+   "group": "Cars",
+   "tag": "Commercial vehicle",
+   "era": "Retro",
+   "decade": "1970s",
+   "make": "Bravado"
+  },
+  {
+   "id": "79-bravado-youga-xl",
+   "name": "'79 Bravado Youga XL",
+   "cls": "Vans",
+   "group": "Cars",
+   "tag": "Commercial vehicle",
+   "era": "Classic",
+   "decade": "1970s",
+   "make": "Bravado"
+  },
+  {
+   "id": "endurex-aerobike",
+   "name": "Endurex Aerobike",
+   "cls": "Motorcycles, bicycles and quad bikes",
+   "group": "Bikes",
+   "tag": "Bicycle",
+   "era": "Modern",
+   "decade": "2010s",
+   "make": "Endurex"
+  },
+  {
+   "id": "principe-alvino-v1",
+   "name": "Principe Alvino V1",
+   "cls": "Motorcycles, bicycles and quad bikes",
+   "group": "Bikes",
+   "tag": "Superbike",
+   "era": "Current",
+   "decade": "2020s",
+   "make": "Principe"
+  },
+  {
+   "id": "western-zombie-bobber",
+   "name": "Western Zombie Bobber",
+   "cls": "Motorcycles, bicycles and quad bikes",
+   "group": "Bikes",
+   "tag": "Chopper",
+   "era": "Modern",
+   "decade": "2000s",
+   "make": "Western"
+  },
+  {
+   "id": "maibatsu-boomazoom",
+   "name": "Maibatsu Boomazoom",
+   "cls": "Motorcycles, bicycles and quad bikes",
+   "group": "Bikes",
+   "tag": "Low-power vehicle",
+   "era": "Modern",
+   "decade": "2000s",
+   "make": "Maibatsu"
+  },
+  {
+   "id": "bravado-aphid",
+   "name": "Bravado Aphid",
+   "cls": "Motorcycles, bicycles and quad bikes",
+   "group": "Bikes",
+   "tag": "Dirt bike",
+   "era": "Modern",
+   "decade": "2010s",
+   "make": "Bravado"
+  },
+  {
+   "id": "lcc-avarus",
+   "name": "LCC Avarus",
+   "cls": "Motorcycles, bicycles and quad bikes",
+   "group": "Bikes",
+   "tag": "Chopper",
+   "era": "Modern",
+   "decade": "2000s",
+   "make": "LCC"
+  },
+  {
+   "id": "tuff-bmx",
+   "name": "Tuff BMX",
+   "cls": "Motorcycles, bicycles and quad bikes",
+   "group": "Bikes",
+   "tag": "Bicycle",
+   "era": "Modern",
+   "decade": "2010s",
+   "make": "Tuff"
+  },
+  {
+   "id": "nagasaki-carbon-rs",
+   "name": "Nagasaki Carbon RS",
+   "cls": "Motorcycles, bicycles and quad bikes",
+   "group": "Bikes",
+   "tag": "Superbike",
+   "era": "Modern",
+   "decade": "2010s",
+   "make": "Nagasaki"
+  },
+  {
+   "id": "72-western-cliffhanger",
+   "name": "'72 Western Cliffhanger",
+   "cls": "Motorcycles, bicycles and quad bikes",
+   "group": "Bikes",
+   "tag": "Dirt bike",
+   "era": "Retro",
+   "decade": "1970s",
+   "make": "Western"
+  },
+  {
+   "id": "walter-cruiser",
+   "name": "Walter Cruiser",
+   "cls": "Motorcycles, bicycles and quad bikes",
+   "group": "Bikes",
+   "tag": "Bicycle",
+   "era": "Classic",
+   "decade": "1970s",
+   "make": "Walter"
+  },
+  {
+   "id": "walter-crusher",
+   "name": "Walter Crusher",
+   "cls": "Motorcycles, bicycles and quad bikes",
+   "group": "Bikes",
+   "tag": "Bicycle",
+   "era": "Vintage",
+   "decade": "1970s",
+   "make": "Walter"
+  },
+  {
+   "id": "dinka-double-t",
+   "name": "Dinka Double-T",
+   "cls": "Motorcycles, bicycles and quad bikes",
+   "group": "Bikes",
+   "tag": "Superbike",
+   "era": "Modern",
+   "decade": "2000s",
+   "make": "Dinka"
+  },
+  {
+   "id": "shift-e-fan-e",
+   "name": "Shift-E FAN-E",
+   "cls": "Motorcycles, bicycles and quad bikes",
+   "group": "Bikes",
+   "tag": "Low-power vehicle",
+   "era": "Modern",
+   "decade": "2010s",
+   "make": "Shift-E"
+  },
+  {
+   "id": "72-dinka-enduro",
+   "name": "'72 Dinka Enduro",
+   "cls": "Motorcycles, bicycles and quad bikes",
+   "group": "Bikes",
+   "tag": "Dirt bike",
+   "era": "Retro",
+   "decade": "1970s",
+   "make": "Dinka"
+  },
+  {
+   "id": "del-perro-erode",
+   "name": "Del Perro Erode",
+   "cls": "Motorcycles, bicycles and quad bikes",
+   "group": "Bikes",
+   "tag": "Bicycle",
+   "era": "Current",
+   "decade": "2010s",
+   "make": "Del Perro"
+  },
+  {
+   "id": "principe-esskey",
+   "name": "Principe Esskey",
+   "cls": "Motorcycles, bicycles and quad bikes",
+   "group": "Bikes",
+   "tag": "Sport bike",
+   "era": "Current",
+   "decade": "2010s",
+   "make": "Principe"
+  },
+  {
+   "id": "bermacht-fcr-1000",
+   "name": "Übermacht FCR 1000",
+   "cls": "Motorcycles, bicycles and quad bikes",
+   "group": "Bikes",
+   "tag": "Sport bike",
+   "era": "Modern",
+   "decade": "2010s",
+   "make": "Übermacht"
+  },
+  {
+   "id": "principe-lectro",
+   "name": "Principe Lectro",
+   "cls": "Motorcycles, bicycles and quad bikes",
+   "group": "Bikes",
+   "tag": "Sport bike",
+   "era": "Modern",
+   "decade": "2010s",
+   "make": "Principe"
+  },
+  {
+   "id": "walter-lombike",
+   "name": "Walter Lombike",
+   "cls": "Motorcycles, bicycles and quad bikes",
+   "group": "Bikes",
+   "tag": "Bicycle",
+   "era": "Current",
+   "decade": "2020s",
+   "make": "Walter"
+  },
+  {
+   "id": "maibatsu-manchez",
+   "name": "Maibatsu Manchez",
+   "cls": "Motorcycles, bicycles and quad bikes",
+   "group": "Bikes",
+   "tag": "Dirt bike",
+   "era": "Current",
+   "decade": "2010s",
+   "make": "Maibatsu"
+  },
+  {
+   "id": "western-nightblade",
+   "name": "Western Nightblade",
+   "cls": "Motorcycles, bicycles and quad bikes",
+   "group": "Bikes",
+   "tag": "Chopper",
+   "era": "Modern",
+   "decade": "2010s",
+   "make": "Western"
+  },
+  {
+   "id": "nagasaki-nimbe",
+   "name": "Nagasaki Nimbe",
+   "cls": "Motorcycles, bicycles and quad bikes",
+   "group": "Bikes",
+   "tag": "Low-power vehicle",
+   "era": "Modern",
+   "decade": "2010s",
+   "make": "Nagasaki"
+  },
+  {
+   "id": "taci-ragno",
+   "name": "Taci Ragno",
+   "cls": "Motorcycles, bicycles and quad bikes",
+   "group": "Bikes",
+   "tag": "Low-power vehicle",
+   "era": "Current",
+   "decade": "2010s",
+   "make": "Taci"
+  },
+  {
+   "id": "maibatsu-sanchez",
+   "name": "Maibatsu Sanchez",
+   "cls": "Motorcycles, bicycles and quad bikes",
+   "group": "Bikes",
+   "tag": "Dirt bike",
+   "era": "Modern",
+   "decade": "2000s",
+   "make": "Maibatsu"
+  },
+  {
+   "id": "del-perro-scorcher",
+   "name": "Del Perro Scorcher",
+   "cls": "Motorcycles, bicycles and quad bikes",
+   "group": "Bikes",
+   "tag": "Bicycle",
+   "era": "Current",
+   "decade": "2010s",
+   "make": "Del Perro"
+  },
+  {
+   "id": "nagasaki-sfb-1000",
+   "name": "Nagasaki SFB 1000",
+   "cls": "Motorcycles, bicycles and quad bikes",
+   "group": "Bikes",
+   "tag": "Sport bike",
+   "era": "Current",
+   "decade": "2020s",
+   "make": "Nagasaki"
+  },
+  {
+   "id": "western-sovereign-107",
+   "name": "Western Sovereign 107",
+   "cls": "Motorcycles, bicycles and quad bikes",
+   "group": "Bikes",
+   "tag": "Chopper",
+   "era": "Modern",
+   "decade": "2010s",
+   "make": "Western"
+  },
+  {
+   "id": "nagasaki-street-blazer",
+   "name": "Nagasaki Street Blazer",
+   "cls": "Motorcycles, bicycles and quad bikes",
+   "group": "Bikes",
+   "tag": "Quad bike",
+   "era": "Current",
+   "decade": "2010s",
+   "make": "Nagasaki"
+  },
+  {
+   "id": "dinka-verus",
+   "name": "Dinka Verus",
+   "cls": "Motorcycles, bicycles and quad bikes",
+   "group": "Bikes",
+   "tag": "Quad bike",
+   "era": "Current",
+   "decade": "2010s",
+   "make": "Dinka"
+  },
+  {
+   "id": "airgator-airboat-09",
+   "name": "Airgator Airboat 09",
+   "cls": "Boats and watercraft",
+   "group": "Watercraft",
+   "tag": "River boat",
+   "era": "Current",
+   "decade": "2010s",
+   "make": "Airgator"
+  },
+  {
+   "id": "seashark-azure",
+   "name": "Seashark Azure",
+   "cls": "Boats and watercraft",
+   "group": "Watercraft",
+   "tag": "Personal watercraft",
+   "era": "Current",
+   "decade": "2010s",
+   "make": "Seashark"
+  },
+  {
+   "id": "blade-500",
+   "name": "Blade 500",
+   "cls": "Boats and watercraft",
+   "group": "Watercraft",
+   "tag": "Speedboat",
+   "era": "Current",
+   "decade": "2010s",
+   "make": "Blade"
+  },
+  {
+   "id": "calder-cb69",
+   "name": "Calder CB69",
+   "cls": "Boats and watercraft",
+   "group": "Watercraft",
+   "tag": "Yacht",
+   "era": "Current",
+   "decade": "2010s",
+   "make": "Calder"
+  },
+  {
+   "id": "clarion",
+   "name": "Clarion",
+   "cls": "Boats and watercraft",
+   "group": "Watercraft",
+   "tag": "Speedboat",
+   "era": "Current",
+   "decade": "2010s",
+   "make": "Unbranded"
+  },
+  {
+   "id": "dingus-como",
+   "name": "Dingus Como",
+   "cls": "Boats and watercraft",
+   "group": "Watercraft",
+   "tag": "Motorboat",
+   "era": "Modern",
+   "decade": "2010s",
+   "make": "Dingus"
+  },
+  {
+   "id": "rugger-cretacean",
+   "name": "Rugger Cretacean",
+   "cls": "Boats and watercraft",
+   "group": "Watercraft",
+   "tag": "Work boat",
+   "era": "Classic",
+   "decade": "1990s",
+   "make": "Rugger"
+  },
+  {
+   "id": "calder-dibnah",
+   "name": "Calder Dibnah",
+   "cls": "Boats and watercraft",
+   "group": "Watercraft",
+   "tag": "Yacht",
+   "era": "Modern",
+   "decade": "2010s",
+   "make": "Calder"
+  },
+  {
+   "id": "hulls-flatdeck",
+   "name": "Hulls Flatdeck",
+   "cls": "Boats and watercraft",
+   "group": "Watercraft",
+   "tag": "Work boat",
+   "era": "Modern",
+   "decade": "2000s",
+   "make": "Hulls"
+  },
+  {
+   "id": "rugger-fortune",
+   "name": "Rugger Fortune",
+   "cls": "Boats and watercraft",
+   "group": "Watercraft",
+   "tag": "Work boat",
+   "era": "Vintage",
+   "decade": "1950s",
+   "make": "Rugger"
+  },
+  {
+   "id": "rugger-hemming",
+   "name": "Rugger Hemming",
+   "cls": "Boats and watercraft",
+   "group": "Watercraft",
+   "tag": "Motorboat",
+   "era": "Classic",
+   "decade": "1980s",
+   "make": "Rugger"
+  },
+  {
+   "id": "seashark-hydroblast",
+   "name": "Seashark Hydroblast",
+   "cls": "Boats and watercraft",
+   "group": "Watercraft",
+   "tag": "Personal watercraft",
+   "era": "Modern",
+   "decade": "2010s",
+   "make": "Seashark"
+  },
+  {
+   "id": "crest-kayak",
+   "name": "Crest Kayak",
+   "cls": "Boats and watercraft",
+   "group": "Watercraft",
+   "tag": "",
+   "era": "Modern",
+   "decade": "2020s",
+   "make": "Crest"
+  },
+  {
+   "id": "calder-marquis",
+   "name": "Calder Marquis",
+   "cls": "Boats and watercraft",
+   "group": "Watercraft",
+   "tag": "Motorboat",
+   "era": "Modern",
+   "decade": "2000s",
+   "make": "Calder"
+  },
+  {
+   "id": "dingus-nepa",
+   "name": "Dingus Nepa",
+   "cls": "Boats and watercraft",
+   "group": "Watercraft",
+   "tag": "Work boat",
+   "era": "Current",
+   "decade": "2010s",
+   "make": "Dingus"
+  },
+  {
+   "id": "hulls-pontoon",
+   "name": "Hulls Pontoon",
+   "cls": "Boats and watercraft",
+   "group": "Watercraft",
+   "tag": "Motorboat",
+   "era": "Current",
+   "decade": "2010s",
+   "make": "Hulls"
+  },
+  {
+   "id": "lure-predator-l20s",
+   "name": "Lure Predator L20S",
+   "cls": "Boats and watercraft",
+   "group": "Watercraft",
+   "tag": "River boat",
+   "era": "Current",
+   "decade": "2010s",
+   "make": "Lure"
+  },
+  {
+   "id": "lure-predator-l35p",
+   "name": "Lure Predator L35P",
+   "cls": "Boats and watercraft",
+   "group": "Watercraft",
+   "tag": "Motorboat",
+   "era": "Modern",
+   "decade": "2000s",
+   "make": "Lure"
+  },
+  {
+   "id": "rugger-rhode",
+   "name": "Rugger Rhode",
+   "cls": "Boats and watercraft",
+   "group": "Watercraft",
+   "tag": "Motorboat",
+   "era": "Current",
+   "decade": "2010s",
+   "make": "Rugger"
+  },
+  {
+   "id": "bombora-s23-ccs",
+   "name": "Bombora S23 CCS",
+   "cls": "Boats and watercraft",
+   "group": "Watercraft",
+   "tag": "River boat",
+   "era": "Current",
+   "decade": "2010s",
+   "make": "Bombora"
+  },
+  {
+   "id": "hulls-sea-enchantress",
+   "name": "Hulls Sea Enchantress",
+   "cls": "Boats and watercraft",
+   "group": "Watercraft",
+   "tag": "Motorboat",
+   "era": "Classic",
+   "decade": "1990s",
+   "make": "Hulls"
+  },
+  {
+   "id": "seashark-sedna",
+   "name": "Seashark Sedna",
+   "cls": "Boats and watercraft",
+   "group": "Watercraft",
+   "tag": "Personal watercraft",
+   "era": "Modern",
+   "decade": "2010s",
+   "make": "Seashark"
+  },
+  {
+   "id": "calder-shasa",
+   "name": "Calder Shasa",
+   "cls": "Boats and watercraft",
+   "group": "Watercraft",
+   "tag": "Motorboat",
+   "era": "Current",
+   "decade": "2010s",
+   "make": "Calder"
+  },
+  {
+   "id": "speeder-700-gt",
+   "name": "Speeder 700 GT",
+   "cls": "Boats and watercraft",
+   "group": "Watercraft",
+   "tag": "Speedboat",
+   "era": "Modern",
+   "decade": "2010s",
+   "make": "Speeder"
+  },
+  {
+   "id": "shitzu-squalo",
+   "name": "Shitzu Squalo",
+   "cls": "Boats and watercraft",
+   "group": "Watercraft",
+   "tag": "Motorboat",
+   "era": "Modern",
+   "decade": "2000s",
+   "make": "Shitzu"
+  },
+  {
+   "id": "nagasaki-tao",
+   "name": "Nagasaki Tao",
+   "cls": "Boats and watercraft",
+   "group": "Watercraft",
+   "tag": "Motorboat",
+   "era": "Modern",
+   "decade": "2020s",
+   "make": "Nagasaki"
+  },
+  {
+   "id": "calder-torlan",
+   "name": "Calder Torlan",
+   "cls": "Boats and watercraft",
+   "group": "Watercraft",
+   "tag": "Motorboat",
+   "era": "Modern",
+   "decade": "2020s",
+   "make": "Calder"
+  },
+  {
+   "id": "calder-yakuruna",
+   "name": "Calder Yakuruna",
+   "cls": "Boats and watercraft",
+   "group": "Watercraft",
+   "tag": "Yacht",
+   "era": "Modern",
+   "decade": "2010s",
+   "make": "Calder"
+  },
+  {
+   "id": "bottcher-015a",
+   "name": "Bottcher 015A",
+   "cls": "Planes and helicopters",
+   "group": "Aircraft",
+   "tag": "Passenger plane",
+   "era": "Modern",
+   "decade": "2010s",
+   "make": "Bottcher"
+  },
+  {
+   "id": "bottcher-020",
+   "name": "Bottcher 020",
+   "cls": "Planes and helicopters",
+   "group": "Aircraft",
+   "tag": "Passenger plane",
+   "era": "Classic",
+   "decade": "1980s",
+   "make": "Bottcher"
+  },
+  {
+   "id": "lapwing-300-h",
+   "name": "Lapwing 300-H",
+   "cls": "Planes and helicopters",
+   "group": "Aircraft",
+   "tag": "Plane",
+   "era": "Classic",
+   "decade": "1990s",
+   "make": "Lapwing"
+  },
+  {
+   "id": "decker-crake",
+   "name": "Decker Crake",
+   "cls": "Planes and helicopters",
+   "group": "Aircraft",
+   "tag": "Helicopter",
+   "era": "Classic",
+   "decade": "1990s",
+   "make": "Decker"
+  },
+  {
+   "id": "mammoth-dodo",
+   "name": "Mammoth Dodo",
+   "cls": "Planes and helicopters",
+   "group": "Aircraft",
+   "tag": "Plane",
+   "era": "Retro",
+   "decade": "1940s",
+   "make": "Mammoth"
+  },
+  {
+   "id": "bottcher-duster",
+   "name": "Bottcher Duster",
+   "cls": "Planes and helicopters",
+   "group": "Aircraft",
+   "tag": "Plane",
+   "era": "Vintage",
+   "decade": "1930s",
+   "make": "Bottcher"
+  },
+  {
+   "id": "lapwing-mallard",
+   "name": "Lapwing Mallard",
+   "cls": "Planes and helicopters",
+   "group": "Aircraft",
+   "tag": "Plane",
+   "era": "Classic",
+   "decade": "1990s",
+   "make": "Lapwing"
+  },
+  {
+   "id": "lapwing-mammatus",
+   "name": "Lapwing Mammatus",
+   "cls": "Planes and helicopters",
+   "group": "Aircraft",
+   "tag": "Plane",
+   "era": "Retro",
+   "decade": "1960s",
+   "make": "Lapwing"
+  },
+  {
+   "id": "buckingham-maverick",
+   "name": "Buckingham Maverick",
+   "cls": "Planes and helicopters",
+   "group": "Aircraft",
+   "tag": "Helicopter",
+   "era": "Current",
+   "decade": "2010s",
+   "make": "Buckingham"
+  },
+  {
+   "id": "lapwing-nimbus",
+   "name": "Lapwing Nimbus",
+   "cls": "Planes and helicopters",
+   "group": "Aircraft",
+   "tag": "Passenger plane",
+   "era": "Modern",
+   "decade": "2000s",
+   "make": "Lapwing"
+  },
+  {
+   "id": "nagasaki-sea-sparrow",
+   "name": "Nagasaki Sea Sparrow",
+   "cls": "Planes and helicopters",
+   "group": "Aircraft",
+   "tag": "Helicopter",
+   "era": "Classic",
+   "decade": "1990s",
+   "make": "Nagasaki"
+  },
+  {
+   "id": "buckingham-shamal",
+   "name": "Buckingham Shamal",
+   "cls": "Planes and helicopters",
+   "group": "Aircraft",
+   "tag": "Passenger plane",
+   "era": "Classic",
+   "decade": "1980s",
+   "make": "Buckingham"
+  },
+  {
+   "id": "lapwing-streamer-216-c",
+   "name": "Lapwing Streamer 216-C",
+   "cls": "Planes and helicopters",
+   "group": "Aircraft",
+   "tag": "Plane",
+   "era": "Retro",
+   "decade": "1960s",
+   "make": "Lapwing"
+  },
+  {
+   "id": "buckingham-supervolito",
+   "name": "Buckingham SuperVolito",
+   "cls": "Planes and helicopters",
+   "group": "Aircraft",
+   "tag": "Helicopter",
+   "era": "Modern",
+   "decade": "2000s",
+   "make": "Buckingham"
+  },
+  {
+   "id": "buckingham-swift",
+   "name": "Buckingham Swift",
+   "cls": "Planes and helicopters",
+   "group": "Aircraft",
+   "tag": "Helicopter",
+   "era": "Modern",
+   "decade": "2000s",
+   "make": "Buckingham"
+  },
+  {
+   "id": "buckingham-volatus",
+   "name": "Buckingham Volatus",
+   "cls": "Planes and helicopters",
+   "group": "Aircraft",
+   "tag": "Helicopter",
+   "era": "Current",
+   "decade": "2010s",
+   "make": "Buckingham"
+  },
+  {
+   "id": "97-interstate-benson",
+   "name": "'97 Interstate Benson",
+   "cls": "Trucks",
+   "group": "Service",
+   "tag": "",
+   "era": "Classic",
+   "decade": "1990s",
+   "make": "Interstate"
+  },
+  {
+   "id": "cartright-biff",
+   "name": "Cartright Biff",
+   "cls": "Trucks",
+   "group": "Service",
+   "tag": "",
+   "era": "Modern",
+   "decade": "2000s",
+   "make": "Cartright"
+  },
+  {
+   "id": "declasse-d7700",
+   "name": "Declasse D7700",
+   "cls": "Trucks",
+   "group": "Service",
+   "tag": "",
+   "era": "Modern",
+   "decade": "2000s",
+   "make": "Declasse"
+  },
+  {
+   "id": "vapid-guardian-tx2",
+   "name": "Vapid Guardian TX2",
+   "cls": "Trucks",
+   "group": "Service",
+   "tag": "",
+   "era": "Current",
+   "decade": "2010s",
+   "make": "Vapid"
+  },
+  {
+   "id": "cartright-hauler",
+   "name": "Cartright Hauler",
+   "cls": "Trucks",
+   "group": "Service",
+   "tag": "",
+   "era": "Modern",
+   "decade": "2000s",
+   "make": "Cartright"
+  },
+  {
+   "id": "maibatsu-iota",
+   "name": "Maibatsu Iota",
+   "cls": "Trucks",
+   "group": "Service",
+   "tag": "",
+   "era": "Modern",
+   "decade": "2000s",
+   "make": "Maibatsu"
+  },
+  {
+   "id": "jobuilt-mb2-10",
+   "name": "JoBuilt MB2-10",
+   "cls": "Trucks",
+   "group": "Service",
+   "tag": "",
+   "era": "Modern",
+   "decade": "2000s",
+   "make": "JoBuilt"
+  },
+  {
+   "id": "maibatsu-mule",
+   "name": "Maibatsu Mule",
+   "cls": "Trucks",
+   "group": "Service",
+   "tag": "",
+   "era": "Modern",
+   "decade": "2000s",
+   "make": "Maibatsu"
+  },
+  {
+   "id": "mtl-packer",
+   "name": "MTL Packer",
+   "cls": "Trucks",
+   "group": "Service",
+   "tag": "",
+   "era": "Modern",
+   "decade": "2000s",
+   "make": "MTL"
+  },
+  {
+   "id": "81-jobuilt-phantom-custom",
+   "name": "'81 JoBuilt Phantom Custom",
+   "cls": "Trucks",
+   "group": "Service",
+   "tag": "",
+   "era": "Classic",
+   "decade": "1980s",
+   "make": "JoBuilt"
+  },
+  {
+   "id": "jobuilt-rubble",
+   "name": "JoBuilt Rubble",
+   "cls": "Trucks",
+   "group": "Service",
+   "tag": "",
+   "era": "Modern",
+   "decade": "2000s",
+   "make": "JoBuilt"
+  },
+  {
+   "id": "hvy-airtug",
+   "name": "HVY Airtug",
+   "cls": "Utility vehicles",
+   "group": "Service",
+   "tag": "",
+   "era": "Classic",
+   "decade": "1990s",
+   "make": "HVY"
+  },
+  {
+   "id": "maibatsu-caddy",
+   "name": "Maibatsu Caddy",
+   "cls": "Utility vehicles",
+   "group": "Service",
+   "tag": "",
+   "era": "Modern",
+   "decade": "2000s",
+   "make": "Maibatsu"
+  },
+  {
+   "id": "82-maibatsu-caddy",
+   "name": "'82 Maibatsu Caddy",
+   "cls": "Utility vehicles",
+   "group": "Service",
+   "tag": "",
+   "era": "Classic",
+   "decade": "1980s",
+   "make": "Maibatsu"
+  },
+  {
+   "id": "32-vapid-golfer",
+   "name": "'32 Vapid Golfer",
+   "cls": "Utility vehicles",
+   "group": "Service",
+   "tag": "",
+   "era": "Modern",
+   "decade": "2010s",
+   "make": "Vapid"
+  },
+  {
+   "id": "lifta",
+   "name": "Lifta",
+   "cls": "Utility vehicles",
+   "group": "Service",
+   "tag": "",
+   "era": "Modern",
+   "decade": "2010s",
+   "make": "Unbranded"
+  },
+  {
+   "id": "brute-ripley",
+   "name": "Brute Ripley",
+   "cls": "Utility vehicles",
+   "group": "Service",
+   "tag": "",
+   "era": "Modern",
+   "decade": "2000s",
+   "make": "Brute"
+  },
+  {
+   "id": "brute-taco-van",
+   "name": "Brute Taco Van",
+   "cls": "Utility vehicles",
+   "group": "Service",
+   "tag": "",
+   "era": "Modern",
+   "decade": "2000s",
+   "make": "Brute"
+  },
+  {
+   "id": "th42-telehandler",
+   "name": "TH42 Telehandler",
+   "cls": "Utility vehicles",
+   "group": "Service",
+   "tag": "",
+   "era": "Modern",
+   "decade": "2010s",
+   "make": "TH42"
+  },
+  {
+   "id": "80-interstate-yankee",
+   "name": "'80 Interstate Yankee",
+   "cls": "Utility vehicles",
+   "group": "Service",
+   "tag": "",
+   "era": "Classic",
+   "decade": "1980s",
+   "make": "Interstate"
+  },
+  {
+   "id": "declasse-ambulance",
+   "name": "Declasse Ambulance",
+   "cls": "Emergency services",
+   "group": "Service",
+   "tag": "",
+   "era": "Classic",
+   "decade": "1990s",
+   "make": "Declasse"
+  },
+  {
+   "id": "interstate-ambulance",
+   "name": "Interstate Ambulance",
+   "cls": "Emergency services",
+   "group": "Service",
+   "tag": "",
+   "era": "Modern",
+   "decade": "2000s",
+   "make": "Interstate"
+  },
+  {
+   "id": "hauners-brigade",
+   "name": "Hauners Brigade",
+   "cls": "Emergency services",
+   "group": "Service",
+   "tag": "",
+   "era": "Military",
+   "decade": "2000s",
+   "make": "Hauners"
+  },
+  {
+   "id": "mtl-pumper",
+   "name": "MTL Pumper",
+   "cls": "Emergency services",
+   "group": "Service",
+   "tag": "",
+   "era": "Modern",
+   "decade": "2000s",
+   "make": "MTL"
+  },
+  {
+   "id": "dingus-garda",
+   "name": "Dingus Garda",
+   "cls": "Emergency services",
+   "group": "Service",
+   "tag": "",
+   "era": "Modern",
+   "decade": "2000s",
+   "make": "Dingus"
+  },
+  {
+   "id": "brute-police-riot",
+   "name": "Brute Police Riot",
+   "cls": "Emergency services",
+   "group": "Service",
+   "tag": "",
+   "era": "Modern",
+   "decade": "2000s",
+   "make": "Brute"
+  },
+  {
+   "id": "99-interstate-stockade",
+   "name": "'99 Interstate Stockade",
+   "cls": "Emergency services",
+   "group": "Service",
+   "tag": "",
+   "era": "Classic",
+   "decade": "1990s",
+   "make": "Interstate"
+  },
+  {
+   "id": "hauners-apc",
+   "name": "Hauners APC",
+   "cls": "Military vehicles",
+   "group": "Service",
+   "tag": "",
+   "era": "Military",
+   "decade": "2000s",
+   "make": "Hauners"
+  },
+  {
+   "id": "bottcher-buzzard",
+   "name": "Bottcher Buzzard",
+   "cls": "Military vehicles",
+   "group": "Service",
+   "tag": "",
+   "era": "Military",
+   "decade": "1980s",
+   "make": "Bottcher"
+  },
+  {
+   "id": "hauners-cargobob",
+   "name": "Hauners Cargobob",
+   "cls": "Military vehicles",
+   "group": "Service",
+   "tag": "",
+   "era": "Military",
+   "decade": "2000s",
+   "make": "Hauners"
+  },
+  {
+   "id": "hauners-p-996-lazer",
+   "name": "Hauners P-996 LAZER",
+   "cls": "Military vehicles",
+   "group": "Service",
+   "tag": "",
+   "era": "Military",
+   "decade": "1970s",
+   "make": "Hauners"
+  },
+  {
+   "id": "92-mammoth-patriot",
+   "name": "'92 Mammoth Patriot",
+   "cls": "Military vehicles",
+   "group": "Service",
+   "tag": "",
+   "era": "Military",
+   "decade": "1990s",
+   "make": "Mammoth"
+  },
+  {
+   "id": "hauners-rhino-tank",
+   "name": "Hauners Rhino Tank",
+   "cls": "Military vehicles",
+   "group": "Service",
+   "tag": "",
+   "era": "Military",
+   "decade": "2000s",
+   "make": "Hauners"
+  },
+  {
+   "id": "hauners-ridgway",
+   "name": "Hauners Ridgway",
+   "cls": "Military vehicles",
+   "group": "Service",
+   "tag": "",
+   "era": "Military",
+   "decade": "1940s",
+   "make": "Hauners"
+  },
+  {
+   "id": "buckingham-valkyrie",
+   "name": "Buckingham Valkyrie",
+   "cls": "Military vehicles",
+   "group": "Service",
+   "tag": "",
+   "era": "Military",
+   "decade": "1950s",
+   "make": "Buckingham"
+  },
+  {
+   "id": "hvy-bulldozer",
+   "name": "HVY Bulldozer",
+   "cls": "Industrial vehicles",
+   "group": "Service",
+   "tag": "",
+   "era": "Current",
+   "decade": "2010s",
+   "make": "HVY"
+  },
+  {
+   "id": "mtl-cr5013",
+   "name": "MTL CR5013",
+   "cls": "Industrial vehicles",
+   "group": "Service",
+   "tag": "",
+   "era": "Classic",
+   "decade": "1980s",
+   "make": "MTL"
+  },
+  {
+   "id": "dump",
+   "name": "Dump",
+   "cls": "Industrial vehicles",
+   "group": "Service",
+   "tag": "",
+   "era": "Modern",
+   "decade": "2000s",
+   "make": "Unbranded"
+  },
+  {
+   "id": "b3000-excavator",
+   "name": "B3000 Excavator",
+   "cls": "Industrial vehicles",
+   "group": "Service",
+   "tag": "",
+   "era": "Classic",
+   "decade": "1980s",
+   "make": "B3000"
+  },
+  {
+   "id": "stanley-furrow-tc-2350",
+   "name": "Stanley Furrow TC 2350",
+   "cls": "Industrial vehicles",
+   "group": "Service",
+   "tag": "",
+   "era": "Current",
+   "decade": "2010s",
+   "make": "Stanley"
+  },
+  {
+   "id": "99-jack-sheepe-fieldmaster",
+   "name": "'99 Jack Sheepe Fieldmaster",
+   "cls": "Industrial vehicles",
+   "group": "Service",
+   "tag": "",
+   "era": "Classic",
+   "decade": "1990s",
+   "make": "Jack"
+  },
+  {
+   "id": "whiffler-airport-bus",
+   "name": "Whiffler Airport Bus",
+   "cls": "General-purpose vehicles",
+   "group": "Service",
+   "tag": "",
+   "era": "Modern",
+   "decade": "2000s",
+   "make": "Whiffler"
+  },
+  {
+   "id": "whiffler-bus",
+   "name": "Whiffler Bus",
+   "cls": "General-purpose vehicles",
+   "group": "Service",
+   "tag": "",
+   "era": "Current",
+   "decade": "2020s",
+   "make": "Whiffler"
+  },
+  {
+   "id": "whiffler-dashound",
+   "name": "Whiffler Dashound",
+   "cls": "General-purpose vehicles",
+   "group": "Service",
+   "tag": "",
+   "era": "Modern",
+   "decade": "2000s",
+   "make": "Whiffler"
+  },
+  {
+   "id": "brute-rental-bus",
+   "name": "Brute Rental Bus",
+   "cls": "General-purpose vehicles",
+   "group": "Service",
+   "tag": "",
+   "era": "Modern",
+   "decade": "2000s",
+   "make": "Brute"
+  },
+  {
+   "id": "hulls-seacab",
+   "name": "Hulls Seacab",
+   "cls": "General-purpose vehicles",
+   "group": "Service",
+   "tag": "Watercraft",
+   "era": "Modern",
+   "decade": "2010s",
+   "make": "Hulls"
+  },
+  {
+   "id": "taxi",
+   "name": "Taxi",
+   "cls": "General-purpose vehicles",
+   "group": "Service",
+   "tag": "Sedan",
+   "era": "Modern",
+   "decade": "2000s",
+   "make": "Unbranded"
+  }
+ ],
+ "standoutGroups": [
+  {
+   "name": "Ultra-Luxe",
+   "count": 19
+  },
+  {
+   "name": "Street Racer",
+   "count": 16
+  },
+  {
+   "name": "Stock Car",
+   "count": 7
+  },
+  {
+   "name": "Race Bikes",
+   "count": 11
+  },
+  {
+   "name": "Demolition Derby",
+   "count": 6
+  },
+  {
+   "name": "Mudder",
+   "count": 6
+  },
+  {
+   "name": "Donks",
+   "count": 5
+  },
+  {
+   "name": "Lowriders",
+   "count": 5
+  },
+  {
+   "name": "Hot Rods",
+   "count": 10
+  },
+  {
+   "name": "Ripped & Shredded",
+   "count": 13
+  },
+  {
+   "name": "Retro",
+   "count": 20
+  },
+  {
+   "name": "All-Terrain",
+   "count": 17
+  },
+  {
+   "name": "Driveshaft Famous",
+   "count": 8
+  },
+  {
+   "name": "Chopper",
+   "count": 7
+  },
+  {
+   "name": "Topper",
+   "count": 6
+  },
+  {
+   "name": "Blinged Up",
+   "count": 15
+  },
+  {
+   "name": "Girlypop",
+   "count": 16
+  },
+  {
+   "name": "Patriot",
+   "count": 12
+  },
+  {
+   "name": "Swamp Style",
+   "count": 10
+  },
+  {
+   "name": "Leonida Man",
+   "count": 30
+  },
+  {
+   "name": "Fine Art",
+   "count": 17
+  },
+  {
+   "name": "Law & Order",
+   "count": 5
+  },
+  {
+   "name": "Clout Chaser",
+   "count": 8
+  },
+  {
+   "name": "Pedal Power",
+   "count": 6
+  },
+  {
+   "name": "Throwback",
+   "count": 5
+  }
+ ],
+ "standoutExamples": {
+  "Ultra Luxury": "1010 Cheetah, Andrew Node's Thrax",
+  "Street Racing": "Bareback Cypher, Black Widow Emerus",
+  "Stock Car": "Murica Dominator, Battler Picador",
+  "Race Bikes": "Burnished Alvino, Crushed Velvet Double-T",
+  "Demolition Races": "Apocalypse Stallion, Cheshire Rebel",
+  "Mudder": "Mud Crasher Rancher, Tormentor Street Blazer",
+  "Donks": "Blue Silk Walton, Bourbon Windsor",
+  "Lowriders": "Cereza Manana, Seafoam Picador",
+  "Hot Rods": "Blazing Mallard, Blood Fever Sovereign",
+  "Ripped & Shredded": "Anarchist Dominator, Blazin' Phoenix",
+  "Retro": "Applesauce Bobcat, Beast Chino",
+  "Off-Roaders": "Blood Moon Bandito, Bret's Rebel",
+  "DriveShaft Famous": "DriveShaft Journey, DriveShaft Marshall",
+  "Choppers": "Monarch Avarus, Cultist Nightblade",
+  "Promotional Vehicles": "Cherry Popper Boxville, Cousin Carlo's Akane",
+  "Blinged Up": "Ambergris Torlan, Big Shot Baller-STD",
+  "Girlypop": "Azalea Street Blazer, Beach Candy Bobcat",
+  "Patriotism": "1776 Phantom, Allegiance Dorado",
+  "Swamp Style": "Big Game Airboat, Bogskimmer Sea Sparrow",
+  "Leonida Man": "Beer Nuts Yosemite, Berserker Sanchez",
+  "Art": "Ahol Blista, Circles of Hell Youga",
+  "Law & Order": "Alpha Bison, Cold Case L35P",
+  "Clout Chaser": "DWNPLY's Schutzen, Jackals Caracara",
+  "Pedal Power": "Candyman Scorcher, Ghost Cruiser",
+  "Nostalgia": "Bugstars Burrito, Cuban Hermes"
+ }
+}

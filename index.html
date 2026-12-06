@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>GTA 6 Garage Tracker: log, scan and wishlist every vehicle</title>
+<meta name="description" content="An unofficial GTA 6 vehicle collection tracker: all 277 base models by class, scan progress toward 100%, owned cars, a wishlist, standout variants and your own custom entries.">
+<meta name="theme-color" content="#0b0a12">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' x2='1'%3E%3Cstop offset='0' stop-color='%23ff4f9a'/%3E%3Cstop offset='1' stop-color='%23ffa24c'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='url(%23g)'/%3E%3Cpath d='M12 38l5-11c1-2 3-3 5-3h20c2 0 4 1 5 3l5 11v8h-6v-4H18v4h-6z' fill='%23160b16'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="theme.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="sunset" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff4f9a"/><stop offset="1" stop-color="#ffa24c"/></linearGradient></defs></svg>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#garage" aria-label="Garage Tracker home"><span class="mark" aria-hidden="true">🏁</span><span><b>Garage Tracker</b><small>Every ride in Leonida · fan made</small></span></a>
+  <nav class="tabs" role="tablist" aria-label="Sections">
+    <button role="tab" data-tab="garage" aria-selected="true">Vehicles</button>
+    <button role="tab" data-tab="stats" aria-selected="false">Stats</button>
+    <button role="tab" data-tab="standout" aria-selected="false">Standouts &amp; custom</button>
+    <button role="tab" data-tab="about" aria-selected="false">About &amp; sources</button>
+  </nav>
+</div></header>
+<main id="main" class="wrap" tabindex="-1">
+  <div id="loading" class="card" role="status">Loading vehicles…</div>
+
+  <section id="tab-garage" role="tabpanel" hidden>
+    <h1>Build the <span class="g">dream garage.</span></h1>
+    <p class="lede">All 277 base model vehicles, sorted by class. Mark what you've scanned with WAiNK (200 count toward 100%), what you own, and what you're hunting next.</p>
+    <div class="grid kpis" id="kpis"></div>
+    <div class="card filters">
+      <div class="fgrid">
+        <div class="span2"><label class="f" for="q">Search</label><input id="q" type="search" placeholder="Name or make, e.g. Banshee, Vapid" autocomplete="off"></div>
+        <div><label class="f" for="fClass">Class</label><select id="fClass"></select></div>
+        <div><label class="f" for="fStatus">Show</label><select id="fStatus"><option value="all">All vehicles</option><option value="unscanned">Not scanned yet</option><option value="scanned">Scanned</option><option value="owned">In my garage</option><option value="wish">Wishlist</option></select></div>
+        <div><label class="f" for="fEra">Era</label><select id="fEra"></select></div>
+        <div><label class="f" for="fMake">Make</label><select id="fMake"></select></div>
+        <div><label class="f" for="sort">Sort</label><select id="sort"><option value="class">By class</option><option value="az">A to Z</option><option value="year">Oldest first</option><option value="make">By make</option></select></div>
+      </div>
+      <div class="frow"><span id="count" class="muted" aria-live="polite"></span><button class="btn small ghost" id="clearF">Clear filters</button></div>
+    </div>
+    <div class="legend dim small"><span><b class="lg s">◎</b> Scanned (counts for 100%)</span><span><b class="lg o">⌂</b> Owned</span><span><b class="lg w">★</b> Wishlist</span></div>
+    <div id="list"></div>
+  </section>
+
+  <section id="tab-stats" role="tabpanel" hidden>
+    <h1>Garage stats</h1>
+    <div class="grid g2">
+      <div class="card"><h3>Scan progress toward 100%</h3><div id="scanBig"></div></div>
+      <div class="card"><h3>Hunting next</h3><div id="wishOut"></div></div>
+    </div>
+    <h2>Scanned by class</h2>
+    <div class="card"><div id="byClass" class="bars"></div></div>
+    <div class="grid g2">
+      <div><h2>Owned by era</h2><div class="card"><div id="byEra" class="bars"></div></div></div>
+      <div><h2>Top makes in your garage</h2><div class="card"><div id="byMake" class="bars"></div></div></div>
+    </div>
+  </section>
+
+  <section id="tab-standout" role="tabpanel" hidden>
+    <h1>Standouts &amp; custom rides</h1>
+    <p class="lede">The Progress menu has 280 standout variants in 25 groups on top of the base models. Their full names aren't in a public list yet, so count them per group here and log the specific ones you find.</p>
+    <div class="grid g2">
+      <div class="card"><h3>Standout groups</h3><p class="dim small">Group counts from PowerPyx. Examples from gta.guide where the group matches.</p><div id="standouts"></div></div>
+      <div class="card">
+        <h3>Add a vehicle</h3>
+        <form id="addV" class="stack">
+          <div><label class="f" for="cvName">Vehicle name</label><input id="cvName" required maxlength="60" placeholder="e.g. a standout you spotted"></div>
+          <div><label class="f" for="cvGroup">Type</label><select id="cvGroup"></select></div>
+          <div class="chkrow"><label class="chk"><input type="checkbox" id="cvOwned" checked> Owned</label><label class="chk"><input type="checkbox" id="cvScanned"> Scanned</label><label class="chk"><input type="checkbox" id="cvWish"> Wishlist</label></div>
+          <div><label class="f" for="cvNote">Note (optional)</label><input id="cvNote" maxlength="120" placeholder="Where you found it, mods, color…"></div>
+          <button class="btn primary" type="submit">Add to garage</button>
+        </form>
+        <h3 class="mt">Your custom vehicles</h3><div id="customList"></div>
+      </div>
+      <div class="card"><h3>Backup &amp; restore</h3><p class="dim small">Saves automatically in this browser. Export to move devices.</p>
+        <div class="btnrow"><button class="btn primary" id="exportBtn">Export garage (.json)</button><label class="btn" for="importFile">Import file</label><input id="importFile" type="file" accept=".json,application/json" class="sr"><button class="btn ghost" id="resetBtn">Reset</button></div></div>
+    </div>
+  </section>
+
+  <section id="tab-about" role="tabpanel" hidden>
+    <h1>About &amp; sources</h1>
+    <div class="grid g2">
+      <div class="card"><h3>What's confirmed</h3><ul class="plain" id="confirmList"></ul></div>
+      <div class="card"><h3>Sources</h3><ul class="plain" id="sourceList"></ul><p class="dim small">Vehicle names, classes and eras come from these guides. No prices, stats or locations are invented: where a guide doesn't give one, this tool doesn't show one.</p></div>
+    </div>
+  </section>
+</main>
+<footer class="foot"><div class="wrap">
+  <p><strong>Unofficial fan project, not affiliated with Rockstar Games or Take-Two Interactive.</strong> Grand Theft Auto and related names are trademarks of their owners. No official art or logos are used.</p>
+  <p>Data last updated <span id="updated"></span>. · <a href="https://github.com/Bigo47025/gta6-garage-tracker">Source on GitHub</a> · Also try the <a href="https://bigo47025.github.io/gta6-completion-planner/">Completion Planner</a></p>
+</div></footer>
+<div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>
