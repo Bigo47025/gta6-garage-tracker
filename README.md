@@ -18,7 +18,7 @@
 
 **[Open the live garage](https://bigo47025.github.io/gta6-garage-tracker/)** (works on a phone)
 
-## What it does
+## Features
 
 | Tab | What you get |
 | --- | --- |
@@ -33,14 +33,16 @@
 </p>
 <p><img src="docs/screenshots/mobile.png" alt="Phone layout" width="32%"></p>
 
-## What's confirmed and what isn't
+## How it works
+
+### What's confirmed and what isn't
 
 - **557 vehicles** in the Progress menu: 277 base models plus 280 standout variants (PowerPyx, and several other guides agree).
 - **All 277 base model names, classes and eras** come from gta.guide, and its per-class counts match PowerPyx exactly (for example 9 supercars, 26 muscle cars and 28 watercraft).
 - **Standout variants** are shown as group counts only. No full public list of names exists yet, so you log the ones you find as custom entries. gta.guide's group names differ slightly and give two examples per group, which are shown where they match.
 - **Not included**, because no source gives them reliably yet: prices, top speeds and spawn locations.
 
-## Data
+### Data
 
 [`data/vehicles.json`](data/vehicles.json):
 
@@ -48,13 +50,7 @@
 { "id": "bravado-banshee", "name": "Bravado Banshee", "cls": "Sports cars", "group": "Cars", "tag": "", "era": "Modern", "decade": "2000s", "make": "Bravado" }
 ```
 
-## Run it locally
-
-```bash
-python3 -m http.server 8000
-```
-
-## Related
+### Related
 
 - [GTA 6 Completion Planner](https://github.com/Bigo47025/gta6-completion-planner): reads your scan count from this tracker
 - [GTA 6 Collectibles Tracker](https://github.com/Bigo47025/gta6-collectibles-tracker)
@@ -74,7 +70,10 @@ python3 -m http.server 8000
 ```sh
 git clone https://github.com/Bigo47025/gta6-garage-tracker.git
 cd gta6-garage-tracker
-python3 -m http.server 8000   # then open http://localhost:8000
+```
+
+```bash
+python3 -m http.server 8000
 ```
 
 ## Project structure
