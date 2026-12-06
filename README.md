@@ -1,19 +1,22 @@
 <div align="center">
 
+<a href="https://bigo47025.github.io/gta6-garage-tracker/"><img src="docs/hero.png" alt="GTA 6 Garage Tracker screenshot" width="100%"></a>
+
 # GTA 6 Garage Tracker
 
-**Build the dream garage.** All 277 base model vehicles by class, your scan progress toward the 100% checklist, what you own, a wishlist, the 280 standout variants, and your own custom rides.
+**Log, scan and wishlist the vehicles you collect, with stats and standouts.**
 
-[![Live](https://img.shields.io/badge/Live_app-GitHub_Pages-ff4f9a?style=flat-square)](https://bigo47025.github.io/gta6-garage-tracker/)
-[![JavaScript](https://img.shields.io/badge/JavaScript-no_build_step-f7df1e?style=flat-square)](app.js)
-[![Data](https://img.shields.io/badge/Data-JSON-35d0c0?style=flat-square)](data/vehicles.json)
-[![License](https://img.shields.io/badge/Code-MIT-lightgrey?style=flat-square)](LICENSE)
+<a href="https://bigo47025.github.io/gta6-garage-tracker/"><img alt="Live demo" src="https://img.shields.io/badge/Live_demo-open-a855f7?style=for-the-badge&logo=githubpages&logoColor=white"></a>
+<img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
+<a href="LICENSE"><img alt="MIT License" src="https://img.shields.io/badge/License-MIT-3fb950?style=for-the-badge"></a>
 
-**[Open the live garage](https://bigo47025.github.io/gta6-garage-tracker/)** (works on a phone)
+### [Open the live app →](https://bigo47025.github.io/gta6-garage-tracker/)
 
 </div>
 
-![Vehicle list with scanned, owned and wishlist toggles](docs/garage.png)
+**Build the dream garage.** All 277 base model vehicles by class, your scan progress toward the 100% checklist, what you own, a wishlist, the 280 standout variants, and your own custom rides.
+
+**[Open the live garage](https://bigo47025.github.io/gta6-garage-tracker/)** (works on a phone)
 
 ## What it does
 
@@ -25,10 +28,10 @@
 | **Backup** | Export and import as JSON. It saves automatically in `localStorage`. |
 
 <p>
-<img src="docs/stats.png" alt="Stats by class, era and make" width="49%">
-<img src="docs/standouts.png" alt="Standout group counters and custom vehicles" width="49%">
+<img src="docs/screenshots/stats.png" alt="Stats by class, era and make" width="49%">
+<img src="docs/screenshots/standouts.png" alt="Standout group counters and custom vehicles" width="49%">
 </p>
-<p><img src="docs/mobile.png" alt="Phone layout" width="32%"></p>
+<p><img src="docs/screenshots/mobile.png" alt="Phone layout" width="32%"></p>
 
 ## What's confirmed and what isn't
 
@@ -45,15 +48,6 @@
 { "id": "bravado-banshee", "name": "Bravado Banshee", "cls": "Sports cars", "group": "Cars", "tag": "", "era": "Modern", "decade": "2000s", "make": "Bravado" }
 ```
 
-## Sources
-
-- [gta.guide: GTA 6 vehicles by class](https://gta.guide/gta-6/guides/all-vehicles-by-class): names, classes, eras and standout examples
-- [PowerPyx: GTA 6 Progress Database](https://www.powerpyx.com/gta-6-collectible-guide-progress-database/): totals, class counts and standout group counts
-- [GTABase: GTA 6 100% Completion Guide](https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist): the 200-of-277 scan target
-- [Rockstar Games: Grand Theft Auto VI out now](https://www.rockstargames.com/VI/out-now)
-
-All of them were read on December 6, 2026.
-
 ## Run it locally
 
 ```bash
@@ -68,3 +62,57 @@ python3 -m http.server 8000
 ---
 
 **Unofficial fan project, not affiliated with Rockstar Games or Take-Two Interactive.** Grand Theft Auto and related names are trademarks of their owners. No official art or logos are used. Code is under the [MIT License](LICENSE).
+
+## Tech
+
+- JavaScript
+- JSON data
+- No build step, no framework, no server: static files on GitHub Pages
+
+## Run locally
+
+```sh
+git clone https://github.com/Bigo47025/gta6-garage-tracker.git
+cd gta6-garage-tracker
+python3 -m http.server 8000   # then open http://localhost:8000
+```
+
+## Project structure
+
+```text
+gta6-garage-tracker/
+├── assets/
+│   ├── css/  # styles
+│   │   ├── styles.css
+│   │   └── theme.css
+│   └── js/  # app code
+│       └── app.js
+├── data/  # data files the app reads
+│   └── vehicles.json
+├── docs/
+│   ├── screenshots/  # screenshots used in this README
+│   │   ├── garage.png
+│   │   ├── mobile.png
+│   │   ├── standouts.png
+│   │   └── stats.png
+│   ├── hero.png  # README hero image
+│   └── social-preview.png  # 1280×640 link preview image
+├── index.html  # the page (GitHub Pages serves it from the repo root)
+├── LICENSE  # MIT
+└── README.md
+```
+
+## Credits and sources
+
+### Sources
+
+- [gta.guide: GTA 6 vehicles by class](https://gta.guide/gta-6/guides/all-vehicles-by-class): names, classes, eras and standout examples
+- [PowerPyx: GTA 6 Progress Database](https://www.powerpyx.com/gta-6-collectible-guide-progress-database/): totals, class counts and standout group counts
+- [GTABase: GTA 6 100% Completion Guide](https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist): the 200-of-277 scan target
+- [Rockstar Games: Grand Theft Auto VI out now](https://www.rockstargames.com/VI/out-now)
+
+All of them were read on December 6, 2026.
+
+## License
+
+Released under the [MIT License](LICENSE).
